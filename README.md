@@ -82,12 +82,12 @@ The engine follows a modular architecture with clear separation of concerns:
 - **spdlog:** Fast C++ logging library
 
 ## Getting Started
-Visual Studio 2022 is recommended for Windows development.
+Visual Studio 2026 is recommended for Windows development.
 
 ### Prerequisites
 
 - Windows 10/11
-- Visual Studio 2022 with C++ development tools
+- Visual Studio 2026 with C++ development tools
 - Git with submodule support
 
 ### Setup Instructions
@@ -100,7 +100,7 @@ Visual Studio 2022 is recommended for Windows development.
 > cd Robin    
 3. Run the project generation script:
 > GenerateProject.bat
-4. Open Robin.sln in Visual Studio 2022
+4. Open Robin.slnx in Visual Studio 2026
 5. Set the startup project to either Sandbox (for testing) or Editor (for development)
 6. Build and run with F5 or Ctrl+F5
 
